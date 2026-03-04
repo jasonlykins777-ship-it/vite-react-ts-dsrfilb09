@@ -1,0 +1,27 @@
+{
+  "name": "vite-react-typescript-starter",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@turf/turf": "^7.3.4",
+    "mapbox-gl": "^3.19.0",
+    "mgrs": "^2.1.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "utm": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/mapbox-gl": "^3.4.1",
+    "@types/react": "^18.3.28",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "esbuild": "^0.21.5",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.21"
+  }
+}
